@@ -1,0 +1,14 @@
+{
+  "date": "2026-12-21",
+  "updated_at": "2026-12-21T12:54:20.555825+00:00",
+  "farmacie": [
+    {
+      "nome": "info@farmaciediturno.org",
+      "indirizzo": "segreteria",
+      "telefono": "",
+      "orario": "",
+      "lat": 45.4766795,
+      "lon": 9.2325393
+    }
+  ]
+}
